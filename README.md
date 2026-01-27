@@ -95,6 +95,15 @@ terraform apply | tee outputs/terraform-apply.txt
 terraform destroy | tee outputs/terraform-destroy.txt
 ```
 
+![Architecture Plan  Diagram](./pics/tfplan.png)
+
+![Architecture Apply Diagram](./pics/tfapply.png)
+
+![Architecture Apply console Diagram](./pics/tfapplyconsole.png)
+
+![Architecture Destroy Diagram](./pics/tfdestroyy.png)
+
+
 > **Note:** The `tee` command ensures outputs are both displayed in the terminal **and saved to files** for auditing or submission.
 
 ---
