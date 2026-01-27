@@ -41,6 +41,9 @@ All resources were created using **AWS Free Tier–eligible services** and succe
 - **Lockfile** mechanism (`use_lockfile = true`) for safe state updates
 
 ---
+![Architecture Diagram](./pics/tf.png)
+
+
 
 ## 📁 Project Structure
 
